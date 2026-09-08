@@ -9,7 +9,7 @@
     }
   }
 
-  var AB_HOST = 'https://ab2024.ru';
+  var AB_HOST = 'https://abhq.ru';
   var AB_HOST_SLASH = AB_HOST + '/';
   var AB_UID = decodeHidden('NGV6dTgzN28=');
   var AB_TOKENS = [
